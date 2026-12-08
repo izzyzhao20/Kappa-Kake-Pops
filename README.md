@@ -37,7 +37,7 @@ Sales contains the quantity purchased, total amount paid, and payment method. Sa
 
 - The fundraiser brought in **$364.00** from **107 sales** and **181 cake pops**.
 - Supplies cost **$89.82**.
-- **Venmo** was the most common payment method, with 67 sales. 19 sales used Zelle and 19 sales used Cash. Two sales were paid with two separate methods.
+- **Venmo** was the most common payment method, with 67 sales. 19 sales used Zelle and 19 sales used Cash. Two sales used more than one payment method.
 - The average quantity purchased was **1.69 cake pops**. The median quantity purchased was **1 cake pop**. The median is better for analyzing how many cake pops the average customer bought, because there were a few bulk purchases that brought up the average.
 - **188 cake pops** were made: 81 vanilla, 80 chocolate, and 27 strawberry. **7 cake pops** are not accounted for.
 - The net amount raised was **$274.18**.
