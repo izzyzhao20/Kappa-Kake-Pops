@@ -4,9 +4,9 @@ This project uses SQL and SQLite to organize and analyze sales data from Kappa P
 
 ## Project Contents
 - [kappa_kake_pops_v2.db](kappa_kake_pops_v2.db): This is the database used in this project.
-- [kappa_kake_pops_v2_db.sql](kappa_kake_pops_v2_db.sql): This is the main file in DB Browser.
+- [kappa_kake_pops_v2_db.sql](kappa_kake_pops_v2.db.sql): This is the main file in DB Browser.
 - [kappa_sales_for_import.csv](kappa_sales_for_import.csv): This is a list of 107 sales. Each row shows the Customer Name, Total Amount Paid, Quantity Purchased, and Payment Method.
-- [Kappa_Kake_Pops_Original.xlsx](Kappa_Kake_Pops_Original.xlsx): This is the first spreadsheet from the sale. The names have been changed to preserve privacy.
+- [Kappa_Kake_Pops_Original.xls](Kappa_Kake_Pops_Original.xls): This is the first spreadsheet from the sale. The names have been changed to preserve privacy.
 - [kappa_kake_pops_analysis_queries.sql](kappa_kake_pops_analysis_queries.sql): This file contains the SQL queries used to evaluate total revenue, total expenses, preferred payment methods, inventory, flavor amounts, and net amount raised. The file uses SQL queries and functions such as:
     - GROUP BY
     - SELECT
