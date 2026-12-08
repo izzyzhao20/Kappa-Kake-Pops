@@ -49,4 +49,4 @@ Sales contains the quantity purchased, total amount paid, and payment method. Sa
 - Two sales have mixed payment methods, and the exact split was not recorded.
 
 ## Conclusion
-This fundraiser was successful, raising $274.30 for the local philanthropy. This project demonstrates how SQL can be used to organize and analyze financial and operational performance from real-world data.
+This fundraiser was successful, raising $274.30 for the local philanthropy. This project demonstrates how SQL can be used to organize and analyze financial and operational performance from real-world data. However, it would be more useful if flavors were recorded at the time of the sales. Then, flavor preferences could be evaluated and applied for next time.
