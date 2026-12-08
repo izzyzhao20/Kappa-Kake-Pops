@@ -3,10 +3,11 @@
 This project uses SQL and SQLite to organize and analyze sales data from Kappa Phi Lambda Sorority, Inc. cake pop fundraiser at the University of Connecticut. The goal is to evaluate fundraising performance by tracking transactions, revenue, payment methods, inventory, and expenses.
 
 ## Project Contents
-- kappa_kake_pops_v2_db.sql: This is the main file in DB Browser.
-- kappa_sales_for_import.csv: This is a list of 107 sales. Each row shows the Customer Name, Total Amount Paid, Quantity Purchased, and Payment Method.
-- Kappa_Kake_Pops_Original.xlsx: This is the first spreadsheet from the sale. The names have been changed to preserve privacy.
-- kappa_kake_pops_analysis_queries.sql: This file contains the SQL queries used to evaluate total revenue, total expenses, preferred payment methods, inventory, flavor amounts, and net amount raised. The file uses SQL queries and functions such as:
+- [kappa_kake_pops_v2.db](kappa_kake_pops_v2.db): This is the database used in this project.
+- [kappa_kake_pops_v2_db.sql](kappa_kake_pops_v2_db.sql): This is the main file in DB Browser.
+- [kappa_sales_for_import.csv](kappa_sales_for_import.csv): This is a list of 107 sales. Each row shows the Customer Name, Total Amount Paid, Quantity Purchased, and Payment Method.
+- [Kappa_Kake_Pops_Original.xlsx](Kappa_Kake_Pops_Original.xlsx): This is the first spreadsheet from the sale. The names have been changed to preserve privacy.
+- [kappa_kake_pops_analysis_queries.sql](kappa_kake_pops_analysis_queries.sql): This file contains the SQL queries used to evaluate total revenue, total expenses, preferred payment methods, inventory, flavor amounts, and net amount raised. The file uses SQL queries and functions such as:
     - GROUP BY
     - SELECT
     - SUM()
@@ -17,10 +18,10 @@ This project uses SQL and SQLite to organize and analyze sales data from Kappa P
 
 The database includes tables for:
 
-Customers
-Products
-Expenses
-Sales
+- Customers
+- Products
+- Expenses
+- Sales
 
 ## Table Explanations
 
@@ -43,9 +44,9 @@ Sales contains the quantity purchased, total amount paid, and payment method. Sa
 
 ## Additional Information
 
-- Flavor sales were not tracked, so the number sold can't be split by flavor.
+- Flavor sales were not tracked, so the number sold couldn't be sorted by flavor.
 - There were 7 cake pops unaccounted for, which could have been lost, not recorded, or refunded after sales were recorded.
-- Two sales have mixed payment methods, and the exact split is unknown.
+- Two sales have mixed payment methods, and the exact split was not recorded.
 
 ## Conclusion
 This fundraiser was successful, raising $274.30 for the local philanthropy. This project demonstrates how SQL can be used to organize and analyze financial and operational performance from real-world data.
