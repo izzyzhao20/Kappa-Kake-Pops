@@ -7,8 +7,8 @@ This project uses SQL and SQLite to organize and analyze sales data from Kappa P
 - kappa_sales_for_import.csv: This is a list of 107 sales. Each row shows the Customer Name, Total Amount Paid, Quantity Purchased, and Payment Method.
 - Kappa_Kake_Pops_Original.xlsx: This is the first spreadsheet from the sale. The names have been changed to preserve privacy.
 - kappa_kake_pops_analysis_queries.sql: This file contains the SQL queries used to evaluate total revenue, total expenses, preferred payment methods, inventory, flavor amounts, and net amount raised. The file uses SQL queries and functions such as:
-    -SELECT
     - GROUP BY
+    - SELECT
     - SUM()
     - COUNT()
     - ORDER BY
@@ -32,25 +32,20 @@ Expenses includes the item name, quantity, and price. Expense_ID is the primary 
 
 Sales contains the quantity purchased, total amount paid, and payment method. Sale_ID is the primary key. It contains references to the foreign key Customer_ID and Product_ID.
 
-# SQL Queries
-
 ## Key Findings
 
 - The fundraiser brought in **$364.12** from **107 sales** and **181 cake pops**.
-- Supplies cost **$89.82** (one Walmart trip), leaving **$274.30** before any refunds.
-- **Venmo** was the most common payment method: 67 sales worth $216.12. Cash brought in $52.00 and Zelle brought in $74.00. Two sales were paid with two methods.
-- The average sale was **$3.40**, ranging from $2 to $20.
-- **188 cake pops** were made: 81 vanilla, 80 chocolate, and 27 strawberry. Each flavor sold for $2.
-- **7 cake pops** are not accounted for. Two may have been refunded.
+- Supplies cost **$89.82**.
+- **Venmo** was the most common payment method, with 67 sales. 19 sales used Zelle and 19 sales used Cash. Two sales were paid with two separate methods.
+- The average quantity purchased was **1.69 cake pops**. The median quantity purchased was **1 cake pop**. The median is better for analyzing how many cake pops the average customer bought, because there were a few bulk purchases that brought up the average.
+- **188 cake pops** were made: 81 vanilla, 80 chocolate, and 27 strawberry. **7 cake pops** are not accounted for.
+- The net amount raised was **$274.30**.
 
-## Limitations
+## Additional Information
 
-- Flavor sales are not tracked, so the number sold can't be split by flavor.
-- The net amount does not subtract refunds, since the exact refund amount is not recorded.
+- Flavor sales were not tracked, so the number sold can't be split by flavor.
+- There were 7 cake pops unaccounted for, which could have been lost, not recorded, or refunded after sales were recorded.
 - Two sales have mixed payment methods, and the exact split is unknown.
 
-## Future Improvements
-
-- Record the flavor for each sale.
-- Record refunds in their own table.
-- Keep the receipt date for each expense.
+## Conclusion
+This fundraiser was successful, raising $274.30 for the local philanthropy. This project demonstrates how SQL can be used to organize and analyze financial and operational performance from real-world data.
